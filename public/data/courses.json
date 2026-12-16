@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "Web Development with React",
+    "category": "Web Development",
+    "level": "Beginner",
+    "instructor": "Sarah Mitchell",
+    "durationHours": 12,
+    "lessons": 24,
+    "rating": 4.7,
+    "description": "Learn to build modern, component-based web apps using React, hooks and React Router."
+  },
+  {
+    "id": 2,
+    "title": "Cloud Computing Fundamentals",
+    "category": "Cloud",
+    "level": "Beginner",
+    "instructor": "David Chen",
+    "durationHours": 8,
+    "lessons": 16,
+    "rating": 4.5,
+    "description": "Understand IaaS, PaaS and SaaS, and deploy your first application to the cloud."
+  },
+  {
+    "id": 3,
+    "title": "Networking Essentials",
+    "category": "Networking",
+    "level": "Beginner",
+    "instructor": "Priya Sharma",
+    "durationHours": 10,
+    "lessons": 20,
+    "rating": 4.4,
+    "description": "Cover the OSI model, IP addressing, subnetting and basic router and switch configuration."
+  },
+  {
+    "id": 4,
+    "title": "Advanced JavaScript Patterns",
+    "category": "Web Development",
+    "level": "Advanced",
+    "instructor": "Tom Walker",
+    "durationHours": 14,
+    "lessons": 28,
+    "rating": 4.8,
+    "description": "Master closures, async/await, modules and design patterns used in production code."
+  },
+  {
+    "id": 5,
+    "title": "Cybersecurity Basics",
+    "category": "Security",
+    "level": "Beginner",
+    "instructor": "Aisha Rahman",
+    "durationHours": 9,
+    "lessons": 18,
+    "rating": 4.6,
+    "description": "Learn common threats, password security, firewalls and how to protect systems and data."
+  },
+  {
+    "id": 6,
+    "title": "DevOps with Docker and GitHub Actions",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "instructor": "James O'Brien",
+    "durationHours": 11,
+    "lessons": 22,
+    "rating": 4.7,
+    "description": "Containerise apps with Docker and automate testing and deployment with CI/CD pipelines."
+  },
+  {
+    "id": 7,
+    "title": "Database Design with SQL",
+    "category": "Data",
+    "level": "Intermediate",
+    "instructor": "Emily Nguyen",
+    "durationHours": 10,
+    "lessons": 20,
+    "rating": 4.5,
+    "description": "Design relational databases, write SQL queries and apply normalisation in real projects."
+  },
+  {
+    "id": 8,
+    "title": "Python for Data Analysis",
+    "category": "Data",
+    "level": "Intermediate",
+    "instructor": "Raj Patel",
+    "durationHours": 13,
+    "lessons": 26,
+    "rating": 4.6,
+    "description": "Use Python, pandas and charts to clean, analyse and visualise real-world datasets."
+  },
+  {
+    "id": 9,
+    "title": "UI/UX Design Principles",
+    "category": "Design",
+    "level": "Beginner",
+    "instructor": "Chloe Martin",
+    "durationHours": 7,
+    "lessons": 14,
+    "rating": 4.3,
+    "description": "Learn layout, colour, typography and accessibility to design interfaces people enjoy using."
+  },
+  {
+    "id": 10,
+    "title": "Agile Project Management",
+    "category": "Management",
+    "level": "Intermediate",
+    "instructor": "Mark Robinson",
+    "durationHours": 6,
+    "lessons": 12,
+    "rating": 4.2,
+    "description": "Run Scrum sprints, write user stories and manage teams with Agile tools and practices."
+  }
+]

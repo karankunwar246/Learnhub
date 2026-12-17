@@ -2,7 +2,7 @@
 
 ICT930 Advanced Web Application Development – Assignment 2 (Team of 2, approved by lecturer)
 
-**Live demo:** _add your Vercel URL here_
+**Live demo:** https://learnhub-drab-one.vercel.app
 
 ## Project overview
 
@@ -49,7 +49,7 @@ src/
     layout/    # Navbar, Footer, Layout (page shell)
     ui/        # Reusable UI: Loader, ErrorMessage, Button, Modal, ProgressBar…
     features/  # Feature components: CourseCard, CourseFilters…
-  context/     # EnrolmentContext (shared state)
+  context/     # EnrolmentContext, AuthContext (shared state)
   hooks/       # useCourses (async data loading)
   pages/       # One component per route
   styles/      # global.css
@@ -70,4 +70,4 @@ src/
 | Member | Main responsibilities |
 |---|---|
 | Karan Kunwar | Setup, routing, layout, Courses search/filters, Dashboard, deployment |
-| _Partner name_ | Mock data, UI components, Course Details/enrol, Profile form, screenshots |
+| Ezra Murangiri | Mock data, UI components, Course Details/enrol, Profile form, screenshots |
